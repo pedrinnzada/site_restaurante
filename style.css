@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+
+body {
+  background: #ebebeb;
+}
+
+header {
+  background: #a76426;
+  color: rgb(255, 255, 255);
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 8px;
+  text-decoration: none;
+}
+
+section {
+  padding: 20px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+  background: #25d366;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card h3 {
+  margin-top: 10px;
+  font-size: 20px;
+}
+
+.galeria {
+  gap: 10px;
+}
+
+.galeria img {
+    display: block;
+    margin: auto;
+    margin-top: 20px;
+    width: 230px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.galeria img:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+    transition: ease-in-out 0.3s;
+}
+iframe {
+  margin-top: 10px;
+  width: 100%;
+  height: 250px;
+  border: none;
+}
+
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-conteudo {
+  background: white;
+  padding: 20px;
+  width: 90%;
+  border-radius: 10px;
+}
+#servicos h2{
+  margin-bottom: 10px;
+}
+/* WHATSAPP */
+.whats {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  color: white;
+  font-size: 24px;
+  padding: 15px;
+  border-radius: 50%;
+  text-decoration: none;
+}
+
+.footer {
+    display: flex; /* divide em dois lados */
+    align-items: center;
+    justify-content: space-between;
+    background-color: #2e2c2c;
+    color: #f3f3f3;
+    padding: 23px 60px;
+    flex-wrap: wrap; /* pra ficar responsivo */
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* ===== LADO ESQUERDO - IMAGEM ===== */
+.footer-left {
+  flex: 1; /* ocupa metade */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-left img {
+  width: 150px;
+  border-radius: 300px;
+  object-fit: cover;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== LADO DIREITO - CONTATOS ===== */
+.footer-right {
+  flex: 1;
+  text-align: left;
+  padding-left: 40px;
+}
+
+.footer-right h2 {
+  font-size: 2rem;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.footer-right p {
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+
+/* ===== CONTATO ===== */
+.contato {
+  margin: 20px 0;
+  line-height: 1.8;
+}
+
+/* ===== REDES SOCIAIS ===== */
+
+/* ===== DIREITOS AUTORAIS ===== */
+.copy {
+  font-size: 0.85rem;
+  color: #747474;
+  margin-top: 25px;
+}
+
+.divisao{
+    background-color: #7494ec;
+    width: 100%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
