@@ -9,7 +9,7 @@ function irWhats() {
 }
 
 
-/* ===== MODAL DE SAIBA MAIS ===== */
+/*MODAL DE SAIBA MAIS*/
 
 const modal = document.getElementById("modal");
 const tituloModal = document.getElementById("tituloModal");
